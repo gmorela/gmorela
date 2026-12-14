@@ -68,6 +68,6 @@ Built an interactive Streamlit analytics app and AI assistant examining USDA.gov
 
 ## Contact
 
-- **Purdue Email:** `YOUR_PURDUE_EMAIL@purdue.edu`
+- **Purdue Email:** `gmorela@purdue.edu`
 - **LinkedIn:** [linkedin.com/in/grantmoreland](https://www.linkedin.com/in/grantmoreland/)
 - **GitHub:** [github.com/gmorela](https://github.com/gmorela)
